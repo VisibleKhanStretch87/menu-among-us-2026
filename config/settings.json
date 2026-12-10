@@ -1,0 +1,16 @@
+{
+  "build": "gzbr-b4a61b",
+  "stack": [
+    "ruby",
+    "rust",
+    "java",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 430,
+  "rev": "r2p8-3f62"
+}

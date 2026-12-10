@@ -1,0 +1,7 @@
+[package]
+name = "menu_among_us_2026"
+version = "0.2.15"
+edition = "2021"
+
+[dependencies]
+# 4mcz-d440
